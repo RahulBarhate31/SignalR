@@ -1,0 +1,39 @@
+[
+  {
+    "ContainingType": "SignalRDemo.Controllers.ChatController",
+    "Method": "BroadcastMessage",
+    "RelativePath": "api/Chat/broadcast",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SignalRDemo.Controllers.BroadcastRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SignalRDemo.Controllers.ChatController",
+    "Method": "SendRoomMessage",
+    "RelativePath": "api/Chat/room/{room}/message",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "room",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "SignalRDemo.Controllers.MessageRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
