@@ -1,2 +1,3 @@
 Added the OAUth in Master
 Added the Microsoft Login
+Added the Gmail Login
