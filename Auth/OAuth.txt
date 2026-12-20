@@ -1,1 +1,2 @@
 Added the OAUth in Master
+Added the Microsoft Login
