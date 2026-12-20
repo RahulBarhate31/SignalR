@@ -1,4 +1,4 @@
 Added the OAUth in Master
 Added the Microsoft Login
 Added the Gmail Login
- Added the SSO login and SAML
+ Added the SSO login
